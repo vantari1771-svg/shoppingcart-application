@@ -134,7 +134,7 @@ public class AdminController {
 				// System.out.println(path);
 				Files.copy(file.getInputStream(), path, StandardCopyOption.REPLACE_EXISTING);
 
-				session.setAttribute("succMsg", "Saved successfully");
+				session.setAttribute("succMsg", "successfully");
 			}
 		}
 
